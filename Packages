@@ -1,0 +1,15 @@
+Package: com.deinname.noautojoin
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: deinname
+Depends: mobilesubstrate, firmware (>= 6.0), firmware (<< 7.0)
+Filename: ./debs/wifiautoswitcher.deb
+Size: 14336
+MD5sum: 74f236fb688163191521e741c084a098
+SHA1: 67cd8ab0f86023dab4e30c97104e1bf274c4e47a
+SHA256: 729472111edd1b2004e7dd0df0b025a36d31aaa5787597ce0ad535bb6825e1a2
+Section: Tweaks
+Description: Auto-Join pro WLAN abschalten (iOS 6, Testversion)
+Author: deinname
+Name: NoAutoJoin
+
